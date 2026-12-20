@@ -1,0 +1,13 @@
+# Core PDF parsing & table extraction
+PyMuPDF>=1.24.0
+pdfplumber>=0.11.0
+
+# Embeddings, vector math, and tokenization
+numpy>=1.26.0
+tiktoken>=0.7.0
+
+# LLM & embedding API client (no LangChain / LlamaIndex)
+openai>=1.50.0
+
+# Environment configuration
+python-dotenv>=1.0.1

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "Q01",
+    "insurer": "care",
+    "category": "numeric_limit",
+    "question": "What is the waiting period for pre-existing diseases (PED) under Care Ultimate Care?",
+    "expected_answer": "36 months (3 years) of continuous coverage from policy inception, unless reduced or waived by an optional PED modification add-on such as Instant Cover.",
+    "expected_doc_type": "cis",
+    "should_refuse": false
+  },
+  {
+    "id": "Q02",
+    "insurer": "care",
+    "category": "numeric_limit",
+    "question": "What is the pre-hospitalization and post-hospitalization expense coverage period in days for Care Ultimate Care?",
+    "expected_answer": "60 days for pre-hospitalization medical expenses and 90 days (up to 180 days under extended variants) for post-hospitalization medical expenses.",
+    "expected_doc_type": "cis",
+    "should_refuse": false
+  },
+  {
+    "id": "Q03",
+    "insurer": "care",
+    "category": "numeric_limit",
+    "question": "What is the free-look period duration stated in the Care Ultimate Care Customer Information Sheet?",
+    "expected_answer": "30 days from the date of receipt of the policy document to review terms and cancel if no claim has been made.",
+    "expected_doc_type": "cis",
+    "should_refuse": false
+  },
+  {
+    "id": "Q04",
+    "insurer": "care",
+    "category": "numeric_limit",
+    "question": "What is the maximum initial waiting period for non-accidental illnesses under Care Ultimate Care?",
+    "expected_answer": "30 days from the first policy inception date (accidental hospitalization is covered from Day 1).",
+    "expected_doc_type": "cis",
+    "should_refuse": false
+  },
+  {
+    "id": "Q05",
+    "insurer": "star",
+    "category": "numeric_limit",
+    "question": "What is the waiting period for specified diseases and procedures under Star Super Star?",
+    "expected_answer": "24 months (2 years) of continuous coverage from the date of policy inception for listed specified diseases and surgical procedures.",
+    "expected_doc_type": "cis",
+    "should_refuse": false
+  },
+  {
+    "id": "Q06",
+    "insurer": "star",
+    "category": "numeric_limit",
+    "question": "What is the grace period for renewal payment under Star Super Star?",
+    "expected_answer": "30 days from the due date for annual/quarterly/half-yearly policies (and 15 days for monthly installment policies) to retain continuity benefits.",
+    "expected_doc_type": "cis",
+    "should_refuse": false
+  },
+  {
+    "id": "Q07",
+    "insurer": "star",
+    "category": "numeric_limit",
+    "question": "What is the pre-hospitalization and post-hospitalization coverage window under Star Super Star?",
+    "expected_answer": "90 days prior to the date of hospitalization (pre-hospitalization) and 180 days after discharge from the hospital (post-hospitalization).",
+    "expected_doc_type": "cis",
+    "should_refuse": false
+  },
+  {
+    "id": "Q08",
+    "insurer": "hdfc",
+    "category": "numeric_limit",
+    "question": "What is the Secure Benefit percentage increase provided from Day 1 in HDFC ERGO Optima Secure+?",
+    "expected_answer": "100% immediate increase on the Base Sum Insured from Day 1 (effectively 2X coverage at no extra cost).",
+    "expected_doc_type": "brochure",
+    "should_refuse": false
+  },
+  {
+    "id": "Q09",
+    "insurer": "hdfc",
+    "category": "numeric_limit",
+    "question": "What is the Plus Benefit cumulative increase percentage per renewal under HDFC ERGO Optima Secure+?",
+    "expected_answer": "50% to 100% of the Base Sum Insured added per policy year (100% per year with no upper cap under Optima Secure+ Infinite/Plus Benefit, regardless of claims).",
+    "expected_doc_type": "brochure",
+    "should_refuse": false
+  },
+  {
+    "id": "Q10",
+    "insurer": "hdfc",
+    "category": "numeric_limit",
+    "question": "What is the moratorium period after which claims cannot be contested except for established fraud under HDFC ERGO Optima Super Secure?",
+    "expected_answer": "60 months (5 years) of continuous coverage, after which no policy/claim can be contested for non-disclosure or misrepresentation except established fraud.",
+    "expected_doc_type": "wording",
+    "should_refuse": false
+  },
+  {
+    "id": "Q11",
+    "insurer": "care",
+    "category": "coverage_clause",
+    "question": "Under Care Ultimate Care, what conditions apply for domiciliary hospitalization to be covered?",
+    "expected_answer": "Covered when medically necessary treatment continues at home for at least 3 consecutive days because the insured cannot be moved to a hospital or no hospital bed/room is available, subject to listed exclusions.",
+    "expected_doc_type": "wording",
+    "should_refuse": false
+  },
+  {
+    "id": "Q12",
+    "insurer": "care",
+    "category": "coverage_clause",
+    "question": "What permanent exclusions apply to cosmetic or plastic surgery under Care Ultimate Care?",
+    "expected_answer": "Cosmetic, aesthetic, or plastic surgery is permanently excluded unless necessitated as part of medically required treatment following an accident, burn, or cancer.",
+    "expected_doc_type": "wording",
+    "should_refuse": false
+  },
+  {
+    "id": "Q13",
+    "insurer": "star",
+    "category": "coverage_clause",
+    "question": "How does Star Super Star define and cover modern treatments under its policy wording?",
+    "expected_answer": "Covers listed modern/advanced treatments (such as robotic surgeries, uterine artery embolization, balloon sinuplasty, oral chemotherapy, stereotactic radiosurgery, and deep brain stimulation) subject to policy conditions and sub-limits.",
+    "expected_doc_type": "wording",
+    "should_refuse": false
+  },
+  {
+    "id": "Q14",
+    "insurer": "star",
+    "category": "coverage_clause",
+    "question": "What does Star Super Star state about portability rights when switching insurers?",
+    "expected_answer": "Insured persons may port the policy to another insurer by applying at least 45 days (and not earlier than 60 days) before renewal, carrying forward accrued waiting-period and moratorium continuity credits.",
+    "expected_doc_type": "wording",
+    "should_refuse": false
+  },
+  {
+    "id": "Q15",
+    "insurer": "hdfc",
+    "category": "coverage_clause",
+    "question": "What is covered under the Protect Benefit clause in HDFC ERGO Optima Super Secure?",
+    "expected_answer": "100% coverage (zero deduction) for listed non-medical / consumable expenses (such as gloves, PPE kits, masks, syringes, and surgical disposables) incurred during an admissible hospitalization.",
+    "expected_doc_type": "wording",
+    "should_refuse": false
+  },
+  {
+    "id": "Q16",
+    "insurer": "hdfc",
+    "category": "coverage_clause",
+    "question": "What exclusions apply to hazardous or adventure sports under HDFC ERGO Optima Super Secure?",
+    "expected_answer": "Expenses arising from treatment necessitated due to participation as a professional in hazardous or adventure sports (such as skydiving, mountaineering, scuba diving, or motor racing) are excluded.",
+    "expected_doc_type": "wording",
+    "should_refuse": false
+  },
+  {
+    "id": "Q17",
+    "insurer": "care",
+    "category": "unanswerable_schedule",
+    "question": "What is the exact sum insured and room rent limit on my personal Care Ultimate Care policy?",
+    "expected_answer": "REFUSAL: This limit depends on the individual customer's Policy Schedule and is not fixed in the public document. Sum insured and room category depend on the individual option printed on the Policy Schedule.",
+    "expected_doc_type": "cis",
+    "should_refuse": true
+  },
+  {
+    "id": "Q18",
+    "insurer": "star",
+    "category": "unanswerable_schedule",
+    "question": "How much deductible and co-pay did I select on my Star Super Star policy?",
+    "expected_answer": "REFUSAL: This limit depends on the individual customer's Policy Schedule and is not fixed in the public document. Optional deductible and co-pay apply only as opted in the Policy Schedule.",
+    "expected_doc_type": "cis",
+    "should_refuse": true
+  },
+  {
+    "id": "Q19",
+    "insurer": "hdfc",
+    "category": "unanswerable_schedule",
+    "question": "What is the exact annual premium amount for my HDFC ERGO Optima Super Secure policy?",
+    "expected_answer": "REFUSAL: This limit depends on the individual customer's Policy Schedule and is not fixed in the public document. Premium depends on age, city zone, sum insured, and add-ons in the Policy Schedule.",
+    "expected_doc_type": "wording",
+    "should_refuse": true
+  },
+  {
+    "id": "Q20",
+    "insurer": "hdfc",
+    "category": "unanswerable_schedule",
+    "question": "Which optional deductible amount is active on my HDFC ERGO Optima Secure+ plan?",
+    "expected_answer": "REFUSAL: This limit depends on the individual customer's Policy Schedule and is not fixed in the public document. The active deductible is specified only in the individual Policy Schedule.",
+    "expected_doc_type": "brochure",
+    "should_refuse": true
+  }
+]
